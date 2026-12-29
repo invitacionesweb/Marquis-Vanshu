@@ -828,8 +828,8 @@ font-family: 'Inter', sans-serif;
     margin: auto;
     padding: 0;
 }
-.end h2 {
-    font-family: var(--font-principal);
+.end .endnames {
+    font-family: var(--font-secundaria);
     font-size: 3.2rem;
     color:var(--color-3);
     margin: auto;
