@@ -646,6 +646,9 @@ nav {
     font-family: var(--font-principal);
     color: var(--color-principal);
 }
+.forms .limite {
+    font-size: 1.4rem;
+}
 .information-bloque .botones {
     width: 140px;
     height: 110px;
