@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquis &amp; Vanshu - 13.02.2027</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="audiodiv">
+        <audio id="myAudio" preload="auto">
+            <source src="./until-i-found-you-instrumental.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+
+    <p data-aos="fade-up" class="titulocontador">Faltan:</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <p data-aos="fade-up">12:45 Hs - Finca L'Incontro <br> Ruta 226, Km 16,5 - Sierra de los Padres</p>
+                <a data-aos="fade-up" class="boton" target="_blank" href="https://www.google.com/maps/place/Finca+l'incontro,+Km16,5,+RN226,+B7600+Sierra+de+los+Padres,+Provincia+de+Buenos+Aires/@-37.9217885,-57.7424147,15z/data=!4m6!3m5!1s0x95852ff48bb114dd:0xa6ec3e670994aceb!8m2!3d-37.9217885!4d-57.7424147!16s%2Fg%2F11t88q74xr?g_ep=Eg1tbF8yMDI2MTIxNV8wIOC7DCoASAJQAg%3D%3D">CÓMO LLEGAR</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="novios">
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <div class="timeline">
+         <p class="timeline-title">El gran día...</p>
+      <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">12:45 Hs</p>
+                <p data-aos="fade-up" class="timing-text">Tomá tu lugar</p>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">13:00 Hs</p>
+                <p data-aos="fade-up" class="timing-text">Ceremonia</p>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/copas.png" alt="icono">
+                <p data-aos="fade-up">13:30 Hs</p>
+                <p data-aos="fade-up" class="timing-text">Inicio celebración</p>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">21:00 Hs</p>
+                <p data-aos="fade-up" class="timing-text">Vuelta a casa</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO ME VISTO?</button>
+            <div class="accordion-content">
+                <p>ELEGANTE SPORT: ES UNA FIESTA Y QUEREMOS QUE SE NOTE, PERO TAMBIÉN QUE ESTÉS CÓMODO/A PARA BAILAR HASTA EL FINAL.
+                    📸 LAS FOTOS QUEDAN PARA SIEMPRE, ASÍ QUE PONETE LINDO/A, PERO SIN ESTRÉS.
+                    ESO SÍ: EL BLANCO Y LOS COLORES CLAROS SON SOLO DE LA NOVIA 😉
+                </p> <br>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <!-- Frase opcional: si a los novios no les gusta, borrar este párrafo -->
+                <p>SI QUERÉS SUMAR UN MIMO A ESTA NUEVA ETAPA, TE DEJAMOS NUESTROS DATOS:</p>
+                <div class="gift-block">
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="0170090940000045742417">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="marquis.vanshu">COPIAR ALIAS</div>
+                    </div>
+                    <br>
+                    <p>TITULAR: FERNANDEZ EVANGELINA <br> BANCO BBVA</p>
+                    <br>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ PASA SI TENGO MÁS DUDAS?</button>
+            <div class="accordion-content">
+                <p>CREEMOS QUE TODAS TUS DUDAS ESTÁN RESUELTAS, PERO SI TENÉS MÁS CONSULTAS, NO DUDES EN ESCRIBIRNOS.</p>
+                <br>
+                <a class="boton" target="_blank" href="https://wa.me/5492235207461">ESCRIBINOS POR WHATSAPP</a>
+                <br><br>
+            </div>
+        </div>
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+
+    <div class="forms">
+
+        <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbzfFmhyvuncUebh8rA3Dk7bwdt2933aKoPhTJUabKEMhd_4awIDrRb-kA-MUxsugQMrWQ/exec" class="formulario">
+
+            <label class="formtitle">Sólo faltás vos, venís?</label>
+
+            <div class="radio-group">
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="sí" required />
+                <span>Sí</span>
+                </label>
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="no" />
+                <span>No</span>
+                </label>
+            </div>
+
+            <input type="text" name="NOMBRE" placeholder="Nombre" required />
+            <input type="text" name="APELLIDO" placeholder="Apellido" required />
+            <select name="DIETA" required>
+                <option value="" disabled selected>¿Tenés alguna restricción alimentaria?</option>
+                <option value="Ninguna">Ninguna</option>
+                <option value="Vegetariano/a">Vegetariano/a</option>
+                <option value="Vegano/a">Vegano/a</option>
+                <option value="Celíaco/a">Celíaco/a</option>
+            </select>
+            <textarea name="CANCION" placeholder="Recomendale una canción al DJ 🎶"></textarea>
+            <textarea name="MENSAJE" placeholder="Dejales un mensaje a los novios 💌"></textarea>
+
+            <button type="submit" class="boton">ENVIAR</button>
+        </form>
+
+        <p data-aos="fade-up">RECORDÁ COMPLETAR UN FORMULARIO POR PERSONA. <br> HACELO ANTES DEL 30 DE ENERO.</p>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <h2 data-aos="fade-up">Marquis &amp; Vanshu</h2>
+        <p data-aos="fade-down">Lo mejor de la felicidad es cuando la compartís con personas que hacen que la vida merezca la pena.</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+<!-- Cuenta regresiva: 13/02/2027 12:45 hs (hora argentina). Reemplaza a countdwon.js -->
+<script>
+  (function () {
+    const fecha = new Date("2027-02-13T12:45:00-03:00").getTime();
+    function actualizar() {
+      const s = Math.max(0, Math.floor((fecha - Date.now()) / 1000));
+      document.getElementById("dias").textContent = Math.floor(s / 86400);
+      document.getElementById("horas").textContent = Math.floor((s % 86400) / 3600);
+      document.getElementById("minutos").textContent = Math.floor((s % 3600) / 60);
+      document.getElementById("segundos").textContent = s % 60;
+    }
+    actualizar();
+    setInterval(actualizar, 1000);
+  })();
+</script>
+    <script src="./reproductor.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var abrir = !item.classList.contains('active');
+                    headers.forEach(function (h) {
+                        h.parentElement.classList.remove('active');
+                        h.nextElementSibling.style.maxHeight = '0px';
+                    });
+                    if (abrir) {
+                        item.classList.add('active');
+                        header.nextElementSibling.style.maxHeight = header.nextElementSibling.scrollHeight + 'px';
+                    }
+                });
+            });
+
+            // Copiar CBU / alias al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+<!-- Envío del formulario: espera, gracias y error -->
+<script>
+  document.addEventListener("submit", async function (e) {
+    const form = e.target;
+    if (form.name !== "asistenciaform") return;
+    e.preventDefault();
+
+    const datos = new FormData(form);
+    const viene = datos.get("ASISTENCIA") === "sí";
+    const boton = form.querySelector('button[type="submit"]');
+    boton.disabled = true;
+
+    Swal.fire({
+      title: "Esperá un momento...",
+      text: "Estamos enviando tu respuesta",
+      allowOutsideClick: false,
+      allowEscapeKey: false,
+      showConfirmButton: false,
+      didOpen: () => Swal.showLoading()
+    });
+
+    try {
+      const res = await fetch(form.getAttribute("action"), { method: "POST", body: datos });
+      if (!res.ok) throw new Error("Error " + res.status);
+      form.reset();
+      Swal.fire({
+        icon: "success",
+        title: "¡Muchas gracias!",
+        text: viene
+          ? "Ya registramos tu confirmación. ¡Nos vemos en la fiesta!"
+          : "Gracias por avisarnos. ¡Te vamos a extrañar!",
+        confirmButtonText: "Cerrar"
+      });
+    } catch (err) {
+      console.error(err);
+      Swal.fire({
+        icon: "error",
+        title: "Ups, no se pudo enviar",
+        text: "Revisá tu conexión y probá de nuevo.",
+        confirmButtonText: "Cerrar"
+      });
+    } finally {
+      boton.disabled = false;
+    }
+  });
+</script>
+
+</body>
+</html>
